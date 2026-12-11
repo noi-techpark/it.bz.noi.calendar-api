@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "it.bz.noi.calendar-api"
+SPDX-PackageSupplier = "NOI Techpark <digital@noi.bz.it>"
+SPDX-PackageDownloadLocation = "https://github.com/noi-techpark/it.bz.noi.calendar-api"
+
+[[annotations]]
+path = [".github/**", "infrastructure/**", ".config/**", ".gitignore", ".pre-commit-config.yaml", ".dockerignore", "LICENSE", ".env.example", "it.bz.noi.calendar-api.sln", "Dockerfile", "it.bz.noi.calendar-api/.env.example", "it.bz.noi.calendar-api/it.bz.noi.calendar-api.csproj", "it.bz.noi.calendar-api/it.bz.noi.calendar-api.csproj.user", "it.bz.noi.calendar-api/Properties/launchSettings.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "(c) NOI Techpark <digital@noi.bz.it>"
+SPDX-License-Identifier = "CC0-1.0"
